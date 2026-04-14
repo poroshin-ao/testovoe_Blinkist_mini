@@ -1,0 +1,17 @@
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+*.log
+
+*.env
+.env
+.env.local
+.env.*.local
+config.json
+secrets.yaml
+*.pem
+*.key

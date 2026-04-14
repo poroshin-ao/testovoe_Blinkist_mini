@@ -1,0 +1,23 @@
+name: blinkist_prototype
+description: Blinkist mini-prototype for test task
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.2.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  http: ^1.1.0          # Для запросов к API
+  just_audio: ^0.10.5   # Аудиоплеер [[11]]
+  cached_network_image: ^3.3.0  # Кэширование картинок
+  google_fonts: ^6.1.0  # Красивые шрифты
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
